@@ -1,0 +1,21 @@
+test core mapping __device_config_VIRT_BASE
+__device_config_virt_base: ffffffffee000000
+__device_config_space_size: 0000000000001000
+__config_offset_core_0: 0000000000000003
+__device_core_timecmp: 0000000000000088
+test interrupt vector ffffffffee003000
+CoreArray write: pid=00000000 address=0000000000000088 len=8
+timecmp=0000000000abcdef
+test timecmp
+CoreArray write: pid=00000000 address=0000000000000088 len=8
+timecmp=0000000000abcdef
+test rom mapping __rom_virt_base
+mem[__rom_virt_base] 6373697274736f70
+test video commands __video_COMMAND_VIRT_BASE
+clear pixelnum=76800 color=00001234
+redraw
+video width/height base: ffffffffee004000
+width=160 heigth=120
+test video memory __video_virt_base
+r20     ffffffffb0000000
+end test video memory

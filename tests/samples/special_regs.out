@@ -1,0 +1,118 @@
+
+test write: special register
+ip fffffffff1230000
+fpscr 0000000000000000 fe=vzoux rm=rne
+exc_ip fffffffff12303c0
+exc_rip fffffffff12303c0
+exc_ctrl 0000000000000000
+backstore_ctrl 000000000000003d sof=61 bof=0 soc=0 ndirty=0 bod=0
+backstore_pointer fffffffff1730000
+backstore_bottom fffffffff1730000
+backstore_top fffffffff1734000
+stack_bottom fffffffff1630000
+stack_top fffffffff1640000
+program_status 0000000000000000_0000000000010000 pm=0 id=0 dd=0 lp=0 tb=0 ss=0 ic=0 ib=0 pl=0 pp=0 rs=1 future=00000000000000000000000000000000
+page_table_ctrl 00000012345001c7 v=1 pta=0000001234500000 pageoffset=14 nlevels=3
+process_env 0000000000000000
+thread_env 0000000000000000
+steady_counter 0000000000000000
+cycle_counter ffffffffffffffec
+time_match 0000000000000000
+sc_ip ffffffff00000000
+sc_stack_bottom 0000000000000000
+sc_stack_top 0000000000000000
+sc_backstore_bottom 0000000000000000
+sc_backstore_top 0000000000000000
+int_vector_table 0000000000000000
+int_ip fffffffff1230000
+int_pip fffffffff1230090
+int_program_status 0000000000000000_0000000000000000 pm=0 id=0 dd=0 lp=0 tb=0 ss=0 ic=0 ib=0 pl=0 pp=0 rs=0 future=00000000000000000000000000000000
+fault_cause 0000000000000000 x=0 w=0 r=0 a=0 n=0 d=0 ei=0 code=0 vector=0
+fault_address 0000000000000000
+fault_bundle 0000000000000000_0000000000000000 A=00000000000 B=00000000000 C=00000000000 tmplt=sss
+pic_id 0000000000000000
+pic_priority 00000000000000ff vector=255
+pic_priority_class 0000000000000000 class=0
+pic_vector 0000000000000000
+pic_status 0000000000000000
+pic_ipi 0000000000000000
+pic_self 0000000000000000
+pic_request_mask_0 0000000000000000
+pic_request_mask_1 0000000000000000
+pic_request_mask_2 0000000000000000
+pic_request_mask_3 0000000000000000
+pic_service_mask_0 0000000000000000
+pic_service_mask_1 0000000000000000
+pic_service_mask_2 0000000000000000
+pic_service_mask_3 0000000000000000
+pic_trigger_mode_0 0000000000000000
+pic_trigger_mode_1 0000000000000000
+pic_trigger_mode_2 0000000000000000
+pic_trigger_mode_3 0000000000000000
+pic_local_cmci 0000000000008000 vector=0 mask=1
+pic_local_thermal 0000000000008000 vector=0 mask=1
+pic_local_error 0000000000008000 vector=0 mask=1
+pic_local_pmi 0000000000008000 vector=0 mask=1
+pic_local_error 0000000000008000 vector=0 mask=1
+pic_local_lint0 0000000000008000 vector=0 mask=1
+pic_local_lint1 0000000000008000 vector=0 mask=1
+
+test read special register
+ip fffffffff1230130
+exc_ip fffffffff12303c0
+exc_rip fffffffff12303c0
+exc_ctrl 0000000000000000
+fpscr 0000000000000000
+backstore_ctrl 000000000000003d
+backstore_pointer fffffffff1730000
+backstore_bottom fffffffff1730000
+backstore_top fffffffff1734000
+stack_bottom fffffffff1630000
+stack_top fffffffff1640000
+process_env 0000000000000000
+thread_env 0000000000000000
+steady_counter 0000000000000000
+cycle_counter ffffffffffffffa7
+time_match 0000000000000000
+program_status 0000000000010000
+page_table_ctrl 00000012345001c7
+int_vector_table 0000000000000000
+ffffffff00000000
+sc_stack_bottom 0000000000000000
+sc_stack_top 0000000000000000
+sc_backstore_bottom 0000000000000000
+sc_backstore_top 0000000000000000
+int_ip fffffffff1230000
+int_pip fffffffff1230240
+int_program_status 0000000000000000
+fault_cause 0000000000000000
+0000000000000000
+fault_address 0000000000000000
+fault_bundle 0000000000000000_0000000000000000
+pic_id 0000000000000000
+pic_priority 00000000000000ff
+pic_priority_class 0000000000000000
+pic_vector 0000000000000000
+pic_status 0000000000000000
+pic_ipi 0000000000000000
+pic_self 0000000000000000
+pic_request_mask_0 0000000000000000
+pic_request_mask_1 0000000000000000
+pic_request_mask_2 0000000000000000
+pic_request_mask_3 0000000000000000
+service_mask_0 0000000000000000
+service_mask_1 0000000000000000
+service_mask_2 0000000000000000
+service_mask_3 0000000000000000
+trigger_mode_0 0000000000000000
+trigger_mode_1 0000000000000000
+trigger_mode_2 0000000000000000
+trigger_mode_3 0000000000000000
+local_cmci 0000000000008000
+local_timer 0000000000008000
+local_thermal 0000000000008000
+local_error 0000000000008000
+local_pmi 0000000000008000
+local_lint0 0000000000008000
+local_lint1 0000000000008000
+end test special register read/write
